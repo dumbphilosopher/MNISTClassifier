@@ -1,0 +1,6 @@
+# Ignore the Python virtual environment folder
+venv/
+
+# Ignore Python's compiled file cache
+__pycache__/
+*.pyc
